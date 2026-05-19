@@ -6,7 +6,7 @@
       "price": 34.99,
       "category": "Whisky",
       "stock": 80,
-      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Whisky"
+      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Whisky"
     },
     {
       "id": 2,
@@ -14,7 +14,7 @@
       "price": 44.99,
       "category": "Cognac",
       "stock": 55,
-      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Cognac"
+      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Cognac"
     },
     {
       "id": 3,
@@ -22,7 +22,7 @@
       "price": 39.99,
       "category": "Vodka",
       "stock": 100,
-      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Vodka"
+      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Vodka"
     },
     {
       "id": 4,
@@ -30,7 +30,7 @@
       "price": 54.99,
       "category": "Tequila",
       "stock": 40,
-      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Tequila"
+      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Tequila"
     },
     {
       "id": 5,
@@ -38,15 +38,15 @@
       "price": 29.99,
       "category": "Gin",
       "stock": 65,
-      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Gin"
+      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Gin"
     },
     {
       "id": 6,
-      "name": "Moët & Chandon Champagne",
+      "name": "Moet and Chandon Champagne",
       "price": 49.99,
       "category": "Champagne",
       "stock": 30,
-      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Champagne"
+      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Champagne"
     }
   ]
 }
