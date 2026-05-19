@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { ProductsProvider } from "./Context/ProductsContext";
 import Navbar from './Components/Navbar'
 import LandingPage from './Pages/LandingPage'
 import ProductsPage from './Pages/ProductsPage'
@@ -9,6 +10,7 @@ import ProductDetailPage from './Pages/ProductDetailPage'
 function App(){
   return(
     <BrowserRouter>
+    <ProductsProvider>
           <Navbar />
           
           <Routes>
@@ -17,7 +19,9 @@ function App(){
               <Route path = '/products/new' element = {<AddProductPage />} />
               <Route path = '/products/:id' element = {<ProductDetailPage />} />
           </Routes>
+          </ProductsProvider>
     </BrowserRouter>
+  
   )
 }
 

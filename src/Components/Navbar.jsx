@@ -2,11 +2,20 @@ import { NavLink } from "react-router-dom";
  
 function Navbar(){
     return(
-         <nav>
-        <span>Admin</span>
-        <NavLink to='/'>Home</NavLink>
-        <NavLink to='/products'>Products</NavLink>
-        <NavLink to= '/products/new'>Add Products</NavLink>
+         <nav className= "navbar">
+        <span className = "navbar-brand"> Wine Not ?</span>
+        <NavLink to='/'
+         end
+          className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}
+        >Home</NavLink>
+
+        <NavLink to='/products'
+           className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}
+        >Products</NavLink>
+
+        <NavLink to= '/products/new'
+          className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}
+        >Add Products</NavLink>
     </nav>
 
     )

@@ -1,10 +1,16 @@
+import {useNavigate} from "react-router-dom"
+
 function LandingPage(){
+    const navigate = useNavigate()
+
     return(
-        <div>
-            <h1>Wine  Not?</h1>
-            <p>Manage your store here</p>
-            <button>View Product</button>
-            <button>Add New Product</button>
+        <div className="landing">
+            <h1>Wine  Not</h1>
+            <p>Admin Portal</p>
+            <div className="landing-buttons">
+            <button className="btn-primary" onClick={()=> navigate("/products")}>View Inventory</button>
+            <button className="btn-secondary" onClick={()=> navigate ("/products/new")}>Add Product</button>
+            </div>
         </div>
     )
 }

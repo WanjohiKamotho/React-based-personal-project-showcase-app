@@ -1,9 +1,21 @@
-function SearchBar(){
+import {useRef, useEffect} from "react"
+
+function SearchBar({searchTerm, onSearch}){
+    const inputRef = useRef(null)
+
+    useEffect(()=>{
+        inputRef.current.focus()
+    }, [])
+
     return(
         <input
-         type="text"
-         placeholder="Search products..."
-         />
+            ref={inputRef}
+            type="text"
+            value={searchTerm}
+            placeholder="Search here..."
+            onChange={(e) => onSearch(e.target.value)}
+            className="search-bar"
+            />
     )
 }
 
