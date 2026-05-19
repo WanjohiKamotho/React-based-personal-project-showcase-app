@@ -6,15 +6,15 @@
       "price": 34.99,
       "category": "Whisky",
       "stock": 80,
-      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Whisky"
+      "image": "https://images.unsplash.com/photo-1569529465841-dfecdab7503b?q=80&w=1200&auto=format&fit=crop"
     },
     {
       "id": 2,
-      "name": "Hennessy VS Cognac",
+      "name": "Jose Cuervo Especial",
       "price": 44.99,
       "category": "Cognac",
       "stock": 55,
-      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Cognac"
+      "image": "https://images.unsplash.com/photo-1516535794938-6063878f08cc?w=400&fit=crop"
     },
     {
       "id": 3,
@@ -22,7 +22,7 @@
       "price": 39.99,
       "category": "Vodka",
       "stock": 100,
-      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Vodka"
+      "image": "https://images.unsplash.com/photo-1609951651556-5334e2706168?q=80&w=1200&auto=format&fit=crop"
     },
     {
       "id": 4,
@@ -30,7 +30,7 @@
       "price": 54.99,
       "category": "Tequila",
       "stock": 40,
-      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Tequila"
+      "image": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1200&auto=format&fit=crop"
     },
     {
       "id": 5,
@@ -38,7 +38,7 @@
       "price": 29.99,
       "category": "Gin",
       "stock": 65,
-      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Gin"
+      "image":"https://images.unsplash.com/photo-1575650772417-e6b418b0d5b7?q=80&w=1200&auto=format&fit=crop"
     },
     {
       "id": 6,
@@ -46,7 +46,7 @@
       "price": 49.99,
       "category": "Champagne",
       "stock": 30,
-      "image": "https://placehold.co/150x150/1a1a1a/c9a84c?text=Champagne"
+      "image": "https://images.unsplash.com/photo-1560512823-829485b8bf24?q=80&w=1200&auto=format&fit=crop"
     }
   ]
 }
