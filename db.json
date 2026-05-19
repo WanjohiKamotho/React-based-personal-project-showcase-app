@@ -1,0 +1,52 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Johnnie Walker Black Label",
+      "price": 34.99,
+      "category": "Whisky",
+      "stock": 80,
+      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Whisky"
+    },
+    {
+      "id": 2,
+      "name": "Hennessy VS Cognac",
+      "price": 44.99,
+      "category": "Cognac",
+      "stock": 55,
+      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Cognac"
+    },
+    {
+      "id": 3,
+      "name": "Grey Goose Vodka",
+      "price": 39.99,
+      "category": "Vodka",
+      "stock": 100,
+      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Vodka"
+    },
+    {
+      "id": 4,
+      "name": "Don Julio Tequila",
+      "price": 54.99,
+      "category": "Tequila",
+      "stock": 40,
+      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Tequila"
+    },
+    {
+      "id": 5,
+      "name": "Bombay Sapphire Gin",
+      "price": 29.99,
+      "category": "Gin",
+      "stock": 65,
+      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Gin"
+    },
+    {
+      "id": 6,
+      "name": "Moët & Chandon Champagne",
+      "price": 49.99,
+      "category": "Champagne",
+      "stock": 30,
+      "image": "https://via.placeholder.com/150/1a1a1a/c9a84c?text=Champagne"
+    }
+  ]
+}
